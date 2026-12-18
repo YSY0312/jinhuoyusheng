@@ -1,0 +1,127 @@
+[
+  {
+    "name": "1.封面与主菜单",
+    "status": "PASS",
+    "detail": "菜单项: 开始游戏 / 继续游戏（无存档） / 章节选择 / 记忆碎片 / 消防知识"
+  },
+  {
+    "name": "10.控制台错误(封面)",
+    "status": "PASS",
+    "detail": "无 error，无失败请求"
+  },
+  {
+    "name": "2.继续游戏初始禁用(无存档)",
+    "status": "PASS",
+    "detail": "true"
+  },
+  {
+    "name": "3.序章完整阅读",
+    "status": "PASS",
+    "detail": "到达「序章 完」"
+  },
+  {
+    "name": "2/3.解锁第一章按钮可见",
+    "status": "PASS",
+    "detail": "完成界面显示进入第一章"
+  },
+  {
+    "name": "2.进入下一章(修复验证)",
+    "status": "PASS",
+    "detail": "点击后真正进入第一章，不再卡在结局"
+  },
+  {
+    "name": "10.控制台(序章流程)",
+    "status": "PASS",
+    "detail": "无 error"
+  },
+  {
+    "name": "5.消防知识卡字段完整",
+    "status": "PASS",
+    "detail": "正确做法/错误风险/来源/核实状态 均显示"
+  },
+  {
+    "name": "5.消防知识卡字段完整",
+    "status": "PASS",
+    "detail": "正确做法/错误风险/来源/核实状态 均显示"
+  },
+  {
+    "name": "5.消防知识卡字段完整",
+    "status": "PASS",
+    "detail": "正确做法/错误风险/来源/核实状态 均显示"
+  },
+  {
+    "name": "5.消防知识卡字段完整",
+    "status": "PASS",
+    "detail": "正确做法/错误风险/来源/核实状态 均显示"
+  },
+  {
+    "name": "5.消防知识卡字段完整",
+    "status": "PASS",
+    "detail": "正确做法/错误风险/来源/核实状态 均显示"
+  },
+  {
+    "name": "5.消防知识卡字段完整",
+    "status": "PASS",
+    "detail": "正确做法/错误风险/来源/核实状态 均显示"
+  },
+  {
+    "name": "4.第一章全部分支(48条)",
+    "status": "PASS",
+    "detail": "全部 48 条路径均到达「第一章 完」"
+  },
+  {
+    "name": "10.控制台(全分支)",
+    "status": "PASS",
+    "detail": "无 error / 无失败请求"
+  },
+  {
+    "name": "6.自动存档存在",
+    "status": "PASS",
+    "detail": "jinhuo_auto 已写入 localStorage"
+  },
+  {
+    "name": "6.刷新后继续游戏恢复",
+    "status": "PASS",
+    "detail": "刷新前后节点文本一致: \"← 章节\n第一章 熄灯之后\n存档\n读档\n首页\n法律规定\n● 已核实\n发现火情应立\""
+  },
+  {
+    "name": "7.手动存档写入",
+    "status": "PASS",
+    "detail": "jinhuo_slot_1 已写入 localStorage"
+  },
+  {
+    "name": "7.手动读档恢复",
+    "status": "PASS",
+    "detail": "读档回到选项节点，文本与存档前一致: \"焦味越来越明显。你怎么办？\n\n▸立刻拨打 119 报警▸先叫\""
+  },
+  {
+    "name": "2/8.完成界面按钮齐全",
+    "status": "PASS",
+    "detail": "重新阅读本章 / 返回章节选择 / 返回主菜单 均存在"
+  },
+  {
+    "name": "8.重新阅读本章",
+    "status": "PASS",
+    "detail": "回到第一章开头节点"
+  },
+  {
+    "name": "2/8.返回主菜单",
+    "status": "PASS",
+    "detail": "从阅读页回到封面主菜单"
+  },
+  {
+    "name": "9.手机适配(封面)",
+    "status": "PASS",
+    "detail": "390px 无水平溢出"
+  },
+  {
+    "name": "9.手机适配(阅读页)",
+    "status": "PASS",
+    "detail": "390px 无水平溢出"
+  },
+  {
+    "name": "10.控制台(手机)",
+    "status": "PASS",
+    "detail": "无 error"
+  }
+]

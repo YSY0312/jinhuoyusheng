@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* PRD 8.2 设计变量：通过 Tailwind v4 @theme 暴露为工具类（如 bg-bg-deep、text-accent-ember） */
+@theme {
+  --color-bg-deep: #14110f;
+  --color-bg-card: #1f1b18;
+  --color-text-main: #ece6dd;
+  --color-text-muted: #9a9088;
+  --color-accent-ember: #c0392b;
+  --color-accent-gold: #d4a24c;
+  --color-accent-blue: #4a90b8;
+  --color-border: #3a332d;
+
+  --font-sans: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg-deep);
+  color: var(--color-text-main);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
